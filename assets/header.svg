@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240">
+  <rect width="900" height="240" rx="6" fill="#151515"></rect>
+
+  <text x="60" y="108" font-family="Consolas, Menlo, monospace" font-size="56" font-weight="bold" fill="#EEEEEE">
+    <tspan fill="#777777">&gt; </tspan>jinkook.yu
+  </text>
+
+  <rect x="470" y="65" width="26" height="48" fill="#BBBBBB"></rect>
+
+  <text x="60" y="166" font-family="Consolas, Menlo, monospace" font-size="24" fill="#999999">
+    // Problem Solver, Explorer &amp; Gamer
+  </text>
+</svg>
