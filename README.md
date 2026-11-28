@@ -1,10 +1,14 @@
 ![Header](./assets/header.svg)
 
+<p align="right">
+  <b>English</b> · <a href="./README.ko.md">한국어</a>
+</p>
+
 ## About Me
 
-I believe good problem-solving starts with asking good questions.
+I believe good problem-solving starts with a good question.
 
-I like exploring complex real-world problems and building practical, data-driven solutions.
+I use data to solve real-world problems, from question to solution.
 
 ## My Approach
 
@@ -14,11 +18,11 @@ I like exploring complex real-world problems and building practical, data-driven
 
 ## Current Projects
 
-**[Gamer Churn Prediction](https://github.com/JKYUPSYCHE/churn-ml)**
+**[Player Churn Prediction](https://github.com/JKYUPSYCHE/churn-ml)**
 
-Predicting player churn using early behavioral data.
+Predicting churn using early gameplay logs.
 
-**Paper Study**
+**[Paper Study](https://github.com/JKYUPSYCHE/paper-study)**
 
 Understanding AI research and putting ideas into practice.
 
