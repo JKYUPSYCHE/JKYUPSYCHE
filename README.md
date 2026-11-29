@@ -18,13 +18,17 @@ I use data to solve real-world problems, from defining the problem to building a
 
 ## Projects
 
-**[Graph AML](https://github.com/JKYUPSYCHE/graph_aml)**
+**[Graph AML](https://github.com/JKYUPSYCHE/graph_aml)** · Team Lead · Team of 4 · [Dashboard](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/) · [Slides](https://github.com/JKYUPSYCHE/graph_aml/blob/main/assets/GraphAML_donmove.pdf)
 
-We used IBM’s synthetic transaction data to look for signs of money laundering in the links between accounts. I led the team and built a dashboard to compare the models. When we compared the top 500 alerts from each model, the graph neural network found 112 more laundering transactions than XGBoost (about $249 million more in total detected value). I proposed a two-tier workflow so investigators could review high-risk alerts right away and keep lower-scoring suspicious ones flagged for follow-up as staffing allows.
+- Compared a graph neural network with XGBoost for detecting money laundering from account-to-account links
+- In the top 500 alerts, the GNN caught 112 more laundering transactions (~$249M)
+- Proposed a two-tier review: investigate high-risk alerts now, follow up on the rest as staffing allows
 
-**[BebeNori](https://github.com/JKYUPSYCHE/bebenori)**
+**[BebeNori](https://github.com/JKYUPSYCHE/bebenori)** · Data Engineer · Team of 4<!-- · [Demo](STREAMLIT_URL) -->
 
-BebeNori uses firsthand reviews to recommend Seoul’s public kids’ cafés. I handled the data pipeline and made the reviews searchable after filtering out promotional posts. Follow-up questions used to start a new search, so I changed the chatbot to keep track of the venue it had just recommended. It sometimes suggested cafés in Seoul even when users asked about places outside the city. We changed it to say when it lacked evidence for a recommendation. That raised its score for acknowledging missing information from 0.22 to 1.00 in a 16-question test scored by an LLM.
+- RAG chatbot recommending Seoul public kids' cafés from genuine reviews, with promotional posts filtered out
+- Made follow-up questions keep track of the café just recommended
+- Taught it to say when evidence is missing: score 0.22 → 1.00
 
 ### Ongoing
 
