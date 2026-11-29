@@ -10,7 +10,7 @@ I believe good problem-solving starts with a good question.
 
 I use data to solve real-world problems, from defining the problem to building a solution.
 
-## My Approach
+## How I Work
 
 - **Question** — Ask the right questions.
 - **Decide** — Choose methods that fit the problem.
