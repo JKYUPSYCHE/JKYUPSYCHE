@@ -31,7 +31,7 @@ BebeNori uses firsthand reviews to recommend Seoul’s public kids’ cafés. I 
 - [Player Churn Prediction](https://github.com/JKYUPSYCHE/churn-ml) · Predicting churn using early gameplay logs.
 - [Paper Study](https://github.com/JKYUPSYCHE/paper-study) · Understanding AI research and putting ideas into practice.
 
-## Tools I Use
+## Tools
 
 **Data**
 
