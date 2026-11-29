@@ -8,13 +8,13 @@
 
 I believe good problem-solving starts with a good question.
 
-I use data to solve real-world problems, from defining the problem to building a solution.
+I studied cognitive science and now use data to help people decide.
 
 ## How I Work
 
-- **Question** — Ask the right questions.
-- **Decide** — Choose methods that fit the problem.
-- **Build** — Develop solutions that work in practice.
+- **Question** — Ask the right questions
+- **Decide** — Choose methods that fit the problem
+- **Build** — Develop solutions that work in practice
 
 ## Projects
 
@@ -32,8 +32,8 @@ I use data to solve real-world problems, from defining the problem to building a
 
 ### Ongoing
 
-- [Player Churn Prediction](https://github.com/JKYUPSYCHE/churn-ml) · Predicting churn using early gameplay logs.
-- [Paper Study](https://github.com/JKYUPSYCHE/paper-study) · Understanding AI research and putting ideas into practice.
+- [Player Churn Prediction](https://github.com/JKYUPSYCHE/churn-ml) · Predicting churn using early gameplay logs
+- [Paper Study](https://github.com/JKYUPSYCHE/paper-study) · Understanding AI research and putting ideas into practice
 
 ## Tools
 
