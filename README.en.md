@@ -20,7 +20,7 @@ I studied cognitive science and now use data to help people decide.
 
 ### Main
 
-**[Graph AML](https://github.com/JKYUPSYCHE/graph_aml)** · Team Lead · Team of 4 · [Dashboard](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/) · [Slides](https://github.com/JKYUPSYCHE/graph_aml/blob/main/assets/GraphAML_donmove.pdf)
+**[Graph AML](https://github.com/JKYUPSYCHE/graph-aml)** · Team Lead · Team of 4 · [Dashboard](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/) · [Slides](https://github.com/JKYUPSYCHE/graph-aml/blob/main/assets/GraphAML_donmove.pdf)
 
 - Compared a graph neural network with XGBoost for detecting money laundering from account-to-account links
 - In the top 500 alerts, the GNN caught 112 more laundering transactions (~$249M)

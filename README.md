@@ -20,7 +20,7 @@
 
 ### Main
 
-**[돈무브 (Graph AML)](https://github.com/JKYUPSYCHE/graph_aml)** · Team Lead · 4인 · [대시보드](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/) · [발표자료](https://github.com/JKYUPSYCHE/graph_aml/blob/main/assets/GraphAML_donmove.pdf)
+**[돈무브 (Graph AML)](https://github.com/JKYUPSYCHE/graph-aml)** · Team Lead · 4인 · [대시보드](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/) · [발표자료](https://github.com/JKYUPSYCHE/graph-aml/blob/main/assets/GraphAML_donmove.pdf)
 
 - 계좌 간 거래 관계로 자금세탁을 탐지하는 그래프 신경망(GNN)과 XGBoost를 비교
 - 상위 500건 경보 기준, GNN이 112건(약 2.49억 달러) 더 탐지
