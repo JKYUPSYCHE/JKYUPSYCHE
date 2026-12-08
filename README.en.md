@@ -18,6 +18,8 @@ I studied cognitive science and now use data to help people decide.
 
 ## Projects
 
+### Main
+
 **[Graph AML](https://github.com/JKYUPSYCHE/graph_aml)** · Team Lead · Team of 4 · [Dashboard](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/) · [Slides](https://github.com/JKYUPSYCHE/graph_aml/blob/main/assets/GraphAML_donmove.pdf)
 
 - Compared a graph neural network with XGBoost for detecting money laundering from account-to-account links
@@ -32,8 +34,12 @@ I studied cognitive science and now use data to help people decide.
 
 ### Ongoing
 
-- [Player Churn Prediction](https://github.com/JKYUPSYCHE/churn-ml) · Predicting churn using early gameplay logs
-- [Paper Study](https://github.com/JKYUPSYCHE/paper-study) · Understanding AI research and putting ideas into practice
+- [Player Churn Prediction](https://github.com/JKYUPSYCHE/churn-ml): Predicting churn using early gameplay logs
+- [Paper Study](https://github.com/JKYUPSYCHE/paper-study): Understanding AI research and putting ideas into practice
+
+### Side
+
+- [DCA Investment Dashboard](https://github.com/JKYUPSYCHE/kis-notion): Personal tool that tracks returns (TWR, MDD) with a brokerage API and Notion, and places rebalancing orders
 
 ## Tools
 

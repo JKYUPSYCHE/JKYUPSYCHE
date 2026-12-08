@@ -18,6 +18,8 @@
 
 ## Projects
 
+### Main
+
 **[돈무브 (Graph AML)](https://github.com/JKYUPSYCHE/graph_aml)** · Team Lead · 4인 · [대시보드](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/) · [발표자료](https://github.com/JKYUPSYCHE/graph_aml/blob/main/assets/GraphAML_donmove.pdf)
 
 - 계좌 간 거래 관계로 자금세탁을 탐지하는 그래프 신경망(GNN)과 XGBoost를 비교
@@ -32,8 +34,12 @@
 
 ### Ongoing
 
-- [게임 유저 이탈 예측](https://github.com/JKYUPSYCHE/churn-ml) · 초기 플레이 로그를 활용한 유저 이탈 예측
-- [Paper Study](https://github.com/JKYUPSYCHE/paper-study) · AI 논문 학습 및 핵심 아이디어 구현
+- [게임 유저 이탈 예측](https://github.com/JKYUPSYCHE/churn-ml): 초기 플레이 로그를 활용한 유저 이탈 예측
+- [Paper Study](https://github.com/JKYUPSYCHE/paper-study): AI 논문 학습 및 핵심 아이디어 구현
+
+### Side
+
+- [적립식 투자 대시보드](https://github.com/JKYUPSYCHE/kis-notion): 증권사 API와 Notion으로 수익률(TWR·MDD)을 기록하고 리밸런싱 주문까지 처리하는 개인 도구
 
 ## Tools
 
