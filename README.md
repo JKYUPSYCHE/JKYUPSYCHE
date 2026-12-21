@@ -34,7 +34,7 @@
 
 ### Ongoing
 
-- [게임 콘텐츠 병목 진단](https://github.com/JKYUPSYCHE/game-bottleneck): 플레이 로그 기반 콘텐츠 진행 병목 진단 및 운영 의사결정 지원
+- [게임 콘텐츠 병목 진단](https://github.com/JKYUPSYCHE/content-bottleneck): 플레이 로그 기반 콘텐츠 진행 병목 진단 및 운영 의사결정 지원
 - [Paper Study](https://github.com/JKYUPSYCHE/paper-study): AI 논문 학습 및 핵심 아이디어 구현
 
 ### Side

@@ -34,7 +34,7 @@ I studied cognitive science and now use data to help people decide.
 
 ### Ongoing
 
-- [Game Content Bottleneck Analysis](https://github.com/JKYUPSYCHE/game-bottleneck): Diagnosing progression bottlenecks and supporting operational decisions using gameplay logs
+- [Game Content Bottleneck Analysis](https://github.com/JKYUPSYCHE/content-bottleneck): Diagnosing progression bottlenecks and supporting operational decisions using gameplay logs
 - [Paper Study](https://github.com/JKYUPSYCHE/paper-study): Understanding AI research and putting ideas into practice
 
 ### Side
