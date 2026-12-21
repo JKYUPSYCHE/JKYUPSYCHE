@@ -34,7 +34,7 @@ I studied cognitive science and now use data to help people decide.
 
 ### Ongoing
 
-- [Player Churn Prediction](https://github.com/JKYUPSYCHE/churn-ml): Predicting churn using early gameplay logs
+- [Game Content Bottleneck Analysis](https://github.com/JKYUPSYCHE/game-bottleneck): Diagnosing progression bottlenecks and supporting operational decisions using gameplay logs
 - [Paper Study](https://github.com/JKYUPSYCHE/paper-study): Understanding AI research and putting ideas into practice
 
 ### Side
